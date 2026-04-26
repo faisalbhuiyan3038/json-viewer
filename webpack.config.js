@@ -21,7 +21,7 @@ module.exports = {
   module: {
     rules: [
       {
-        test: /\.js$/,
+        test: /\.(js|mjs)$/,
         use: {
           loader: 'babel-loader',
           options: {
@@ -49,7 +49,7 @@ module.exports = {
     ],
   },
   resolve: {
-    extensions: ['.ts', '.tsx', '...'],
+    extensions: ['.ts', '.tsx', '.mjs', '...'],
     alias: {
       'devtools/client/shared/vendor/react': 'react',
       'devtools/client/shared/vendor/react-dom': 'react-dom',
